@@ -1,1 +1,6 @@
 .env
+node_modules    
+PolymarketEvents.json
+PolymarketIPL.json
+PolymarketTags.json
+PolymarketSports.json
