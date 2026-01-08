@@ -1,0 +1,13 @@
+{
+    "name": "polymarket-traders",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "",
+    "main": "fetch_events.js",
+    "scripts": {
+        "start": "node fetch_events.js"
+    },
+    "dependencies": {
+        "axios": "^1.6.0"
+    }
+}
